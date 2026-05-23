@@ -1,0 +1,9 @@
+train/
+test/
+.ipynb_checkpoints/
+brain tumor 50%/
+
+*.h5
+*.keras
+*.pth
+*.pt
